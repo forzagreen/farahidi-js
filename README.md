@@ -1,6 +1,8 @@
 # farahidi
 
 [![npm](https://img.shields.io/npm/v/farahidi)](https://www.npmjs.com/package/farahidi)
+[![npm downloads](https://img.shields.io/npm/dm/farahidi)](https://www.npmjs.com/package/farahidi)
+[![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/farahidi)](https://www.jsdelivr.com/package/npm/farahidi)
 [![Node.js version](https://img.shields.io/node/v/farahidi)](https://www.npmjs.com/package/farahidi)
 [![CI](https://github.com/forzagreen/farahidi-js/actions/workflows/ci.yml/badge.svg)](https://github.com/forzagreen/farahidi-js/actions/workflows/ci.yml)
 [![License](https://img.shields.io/npm/l/farahidi)](LICENSE)
